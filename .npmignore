@@ -2,10 +2,8 @@ test
 coverage
 .travis.yml
 scripts/
-tslint.json
-.eslintrc.js
-.eslintcache
-.eslintignore
+.oxlintrc.json
+.oxfmtrc.json
 .github
 *.ts
 !*.d.ts
