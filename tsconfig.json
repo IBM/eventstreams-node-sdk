@@ -1,14 +1,11 @@
 {
   "compilerOptions": {
     /* Basic Options */
-    "target": "es5", /* Specify ECMAScript target version: 'ES3' (default), 'ES5', 'ES2015', 'ES2016', 'ES2017', or 'ESNEXT'. */
-    "module": "commonjs", /* Specify module code generation: 'none', commonjs', 'amd', 'system', 'umd', 'es2015', or 'ESNext'. */
+    "target": "es2023", /* Node.js 22, the oldest supported LTS line, implements all of ES2023. */
+    "module": "node20", /* Emits CommonJS or ES modules per file, following Node.js rules; this package is CommonJS. */
     "resolveJsonModule": true,
     "lib": [
-      "es5",
-      "es2015",
-      "dom",
-      "scripthost"
+      "es2023"
     ],
     /* Build source files into a folder called `dist` to maintain clean directories, free of ts-generated files */
     "outDir": "./dist",
@@ -16,9 +13,9 @@
     "declaration": true, /* Generates corresponding '.d.ts' file. */
     "sourceMap": true, /* Generates corresponding '.map' file. */
     /* Strict Type-Checking Options */
+    "strict": false, /* The generated SDK sources rely on implicit any. */
     "alwaysStrict": true, /* Parse in strict mode and emit "use strict" for each source file. */
     /* Module Resolution Options */
-    "moduleResolution": "node", /* Specify module resolution strategy: 'node' (Node.js) or 'classic' (TypeScript pre-1.6). */
     "types": [
       "node"
     ], /* Type declaration files to be included in compilation. */
