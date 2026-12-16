@@ -18,7 +18,7 @@
  * IBM OpenAPI SDK Code Generator Version: 3.93.0-c40121e6-20240729-182103
  */
 
-import * as extend from 'extend';
+import extend = require('extend');
 import { IncomingHttpHeaders, OutgoingHttpHeaders } from 'http';
 import {
   Authenticator,
